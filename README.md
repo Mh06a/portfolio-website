@@ -6,7 +6,7 @@ The website includes a public portfolio and an admin dashboard that allows me to
 
 ## Live Demo
 
-🌐 **[Visit My Portfolio Website](https://marvelous-syrniki-dcf482.netlify.app/)**
+🌐 **[Visit My Portfolio Website](https://mansour-dev-portfolio.netlify.app//)**
 
 ## Features
 
